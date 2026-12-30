@@ -56,16 +56,18 @@ jobs:
               -dname "CN=Sonic31,O=Sonic31,C=US"
           fi
 
-      - name: Verify or restore Firebase config
+      - name: Configure GEMINI_API_KEY & optional Firebase config
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
         run: |
+          if [ -n "$GEMINI_API_KEY" ]; then
+            printf 'GEMINI_API_KEY=%s\n' "$GEMINI_API_KEY" > .env
+          else
+            echo "WARNING: GEMINI_API_KEY secret is not set in GitHub Actions."
+          fi
           if [ ! -f app/google-services.json ] && [ -n "$GOOGLE_SERVICES_JSON" ]; then
             printf '%s\n' "$GOOGLE_SERVICES_JSON" > app/google-services.json
-          fi
-          if [ ! -f app/google-services.json ]; then
-            echo "ERROR: app/google-services.json is missing! Add it to app/google-services.json in GitHub or set the GOOGLE_SERVICES_JSON Actions secret."
-            exit 1
           fi
 
       - name: Grant execute permission for gradlew

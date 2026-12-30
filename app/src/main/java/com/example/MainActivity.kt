@@ -92,10 +92,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        // STEP 1: Initialize Firebase App Check with launch intent BEFORE Compose UI or ViewModels.
-        configureAppCheck(this, intent)
-
-        // STEP 2: Enable full-bleed edge-to-edge display.
+        // Enable full-bleed edge-to-edge display.
         enableEdgeToEdge()
 
         setContent {
