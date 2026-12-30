@@ -1,0 +1,6 @@
+{
+  "name": "Sonic31",
+  "description": "Studio-grade system-wide 31-band graphic equalizer with DynamicsProcessing DSP, spatial audio, real-time analyzer, and Gemini AI Auto-EQ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Sonic31</string>
+    <string name="media_listener_label">Sonic31 Media Session Monitor</string>
+
+    <!-- Navigation -->
+    <string name="nav_eq">EQ</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_spatial">Effects</string>
+    <string name="nav_ai">Gemini AI</string>
+
+    <!-- Top Bar & Status -->
+    <string name="status_active">DSP ACTIVE</string>
+    <string name="status_bypassed">BYPASSED</string>
+    <string name="status_off">STANDBY</string>
+    <string name="action_ab_active">A: EQ</string>
+    <string name="action_ab_bypass">B: RAW</string>
+    <string name="cd_system_setup">System and DSP setup</string>
+    <string name="cd_global_power">Toggle global equalizer</string>
+    <string name="cd_reset_flat">Reset all 31 bands to flat</string>
+    <string name="cd_save_preset">Save current preset</string>
+
+    <!-- EQ Screen -->
+    <string name="label_freq_response">FREQUENCY RESPONSE</string>
+    <string name="label_fine_control">Fine</string>
+    <string name="label_flat">Flat</string>
+    <string name="label_save">Save</string>
+    <string name="label_preamp">PRE-AMP</string>
+    <string name="label_bass">BASS</string>
+    <string name="label_treble">TREBLE</string>
+    <string name="label_limiter">LIMITER</string>
+    <string name="label_visualizer_enable">Enable Live Spectrum</string>
+    <string name="label_visualizer_live">LIVE FFT</string>
+    <string name="label_visualizer_hint">Tap to enable real-time audio spectrum</string>
+    <string name="label_curve_drag_hint">Drag curve to sculpt bands · Double-tap fader to zero</string>
+
+    <!-- Presets Screen -->
+    <string name="title_presets">Presets</string>
+    <string name="subtitle_presets">Studio-tuned 31-band curves &amp; custom saves</string>
+    <string name="section_builtin_presets">Built-In Studio</string>
+    <string name="section_custom_presets">My Custom Presets</string>
+    <string name="empty_custom_presets_title">No custom presets yet</string>
+    <string name="empty_custom_presets_body">Dial in your 31-band curve or ask Gemini AI, then save it here for instant recall.</string>
+    <string name="dialog_save_preset_title">Save Custom Preset</string>
+    <string name="dialog_save_preset_hint">e.g. Sony XM5 Late Night</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_apply">Apply</string>
+    <string name="dialog_delete_preset_title">Delete preset?</string>
+    <string name="cd_delete_preset">Delete custom preset</string>
+
+    <!-- Spatial & Effects Screen -->
+    <string name="title_spatial_effects">Spatial &amp; Effects</string>
+    <string name="subtitle_spatial_effects">3D staging, dynamics &amp; mastering rack</string>
+    <string name="section_spatial_3d">Spatial 3D Surround</string>
+    <string name="label_spatial_master">3D Immersive Stage</string>
+    <string name="label_spatial_subtitle">Airy virtualizer widening for headphones</string>
+    <string name="label_virtualizer">Virtualizer</string>
+    <string name="label_stereo_width">Stereo Width</string>
+    <string name="label_reverb_room">Acoustic Space</string>
+    <string name="section_dynamics_rack">Dynamics &amp; Mastering</string>
+    <string name="label_noise_gate">Noise Gate</string>
+    <string name="label_noise_gate_sub">Suppress low-level hiss &amp; background floor</string>
+    <string name="label_compressor">Multi-Band Compressor</string>
+    <string name="label_compressor_sub">Control dynamic peaks across Low, Mid, High</string>
+    <string name="label_limiter_sub">Brick-wall protection against bass clipping</string>
+    <string name="label_balance">L / R Channel Balance</string>
+    <string name="label_balance_center">Center</string>
+    <string name="label_threshold">Threshold</string>
+    <string name="label_ratio">Ratio</string>
+
+    <!-- Gemini AI Screen -->
+    <string name="title_gemini_ai">AI Sound Assistant</string>
+    <string name="subtitle_gemini_ai">Describe your vibe — Gemini tunes all 31 bands + DSP</string>
+    <string name="hint_ai_prompt">e.g. Punchy Phonk bass without distorting vocals</string>
+    <string name="cd_send_prompt">Generate EQ preset with Gemini AI</string>
+    <string name="ai_thinking_label">Analyzing acoustics &amp; tuning 31 bands…</string>
+    <string name="ai_apply_again">Re-apply</string>
+    <string name="ai_applied_badge">APPLIED</string>
+    <string name="ai_retry">Retry</string>
+    <string name="ai_empty_title">Studio Mastering on Command</string>
+    <string name="ai_empty_body">Tell the assistant your genre, headphones, or mood. It returns calibrated gain values for all 31 ISO bands plus Bass Boost, Virtualizer, and Limiter.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Sonic31 DSP Engine</string>
+    <string name="notif_channel_desc">Keeps 31-band equalization running in the background</string>
+    <string name="notif_title">Sonic31 Active · %1$s</string>
+    <string name="notif_title_bypass">Sonic31 Bypassed · Raw Audio</string>
+    <string name="notif_text_global">System-wide 31-band DynamicsProcessing attached</string>
+    <string name="notif_action_bypass">Bypass</string>
+    <string name="notif_action_enable">Enable EQ</string>
+
+    <!-- System Setup Sheet -->
+    <string name="title_system_setup">System-Wide Engine</string>
+    <string name="subtitle_system_setup">Keep Sonic31 attached across YouTube, Spotify &amp; all apps</string>
+    <string name="setup_service_title">Foreground DSP Service</string>
+    <string name="setup_battery_title">Battery Optimization</string>
+    <string name="setup_battery_sub">Exempt Sonic31 so Android never kills background audio</string>
+    <string name="setup_notif_title">Persistent Notification</string>
+    <string name="setup_notif_sub">Required on Android 13+ for quick bypass controls</string>
+    <string name="setup_visualizer_title">Live Spectrum Visualizer</string>
+    <string name="setup_visualizer_sub">Reads real-time FFT audio levels via Visualizer API</string>
+    <string name="setup_listener_title">Media Session Detection</string>
+    <string name="setup_listener_sub">Auto-detect Spotify, YouTube &amp; active players</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_granted">Active</string>
+    <string name="action_open_settings">Settings</string>
+    <string name="action_reattach">Re-attach Global EQ</string>
+    <string name="action_start_service">Start Service</string>
+</resources>
