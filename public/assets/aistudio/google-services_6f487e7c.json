@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378988222835",
+    "project_id": "sonic-56090",
+    "storage_bucket": "sonic-56090.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378988222835:android:01a6fc19bc5d0cf4b1cd06",
+        "android_client_info": {
+          "package_name": "com.aistudio.sonic31.kqwtxm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8Ew88gkq76iCzJGvkvn3hq_hZjIvBugY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
