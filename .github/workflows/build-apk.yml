@@ -1,4 +1,4 @@
-name: Build Sonic31 Debug APK
+name: Build Sonic31 APK
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
 
 jobs:
   build:
-    name: Build Debug APK
+    name: Build Debug & Release APK
     runs-on: ubuntu-latest
 
     steps:
@@ -37,7 +37,7 @@ jobs:
       - name: Setup Gradle & Cache
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Prepare debug keystore
+      - name: Prepare debug & release keystores
         run: |
           if [ ! -f debug.keystore ]; then
             if [ -f debug.keystore.base64 ]; then
@@ -48,6 +48,12 @@ jobs:
                 -keyalg RSA -keysize 2048 -validity 10000 \
                 -dname "CN=Android Debug,O=Android,C=US"
             fi
+          fi
+          if [ ! -f /tmp/sonic31-release.jks ]; then
+            keytool -genkeypair -v -keystore /tmp/sonic31-release.jks \
+              -storepass sonic31release -alias upload -keypass sonic31release \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Sonic31,O=Sonic31,C=US"
           fi
 
       - name: Verify or restore Firebase config
@@ -65,8 +71,19 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build Debug APK
-        run: ./gradlew assembleDebug --no-daemon
+      - name: Build Debug & Release APKs
+        env:
+          KEYSTORE_PATH: /tmp/sonic31-release.jks
+          STORE_PASSWORD: sonic31release
+          KEY_PASSWORD: sonic31release
+        run: ./gradlew assembleDebug assembleRelease --no-daemon
+
+      - name: Upload Sonic31 Release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Sonic31-Release-APK
+          path: app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
 
       - name: Upload Sonic31 Debug APK
         uses: actions/upload-artifact@v4
